@@ -1,0 +1,16 @@
+{
+  "synthetic_text": "Buenos días. Hoy quiero contarles una idea muy sencilla, pero no quiero que suene apurada. Cada pausa importa, cada intención también.",
+  "pairs": [
+    {"id": "paulina_reed", "group": "synthetic", "source": "source_paulina.wav", "target": "ref_reed.wav", "expected_text": "Buenos días. Hoy quiero contarles una idea muy sencilla, pero no quiero que suene apurada. Cada pausa importa, cada intención también."},
+    {"id": "reed_paulina", "group": "synthetic", "source": "source_reed.wav", "target": "ref_paulina.wav", "expected_text": "Buenos días. Hoy quiero contarles una idea muy sencilla, pero no quiero que suene apurada. Cada pausa importa, cada intención también."},
+    {"id": "reed_monica", "group": "synthetic", "source": "source_reed.wav", "target": "ref_monica.wav", "expected_text": "Buenos días. Hoy quiero contarles una idea muy sencilla, pero no quiero que suene apurada. Cada pausa importa, cada intención también."},
+    {"id": "monica_paulina", "group": "synthetic", "source": "source_monica.wav", "target": "ref_paulina.wav", "expected_text": "Buenos días. Hoy quiero contarles una idea muy sencilla, pero no quiero que suene apurada. Cada pausa importa, cada intención también."},
+    {"id": "paulina_monica", "group": "synthetic", "source": "source_paulina.wav", "target": "ref_monica.wav", "expected_text": "Buenos días. Hoy quiero contarles una idea muy sencilla, pero no quiero que suene apurada. Cada pausa importa, cada intención también."},
+    {"id": "monica_reed", "group": "synthetic", "source": "source_monica.wav", "target": "ref_reed.wav", "expected_text": "Buenos días. Hoy quiero contarles una idea muy sencilla, pero no quiero que suene apurada. Cada pausa importa, cada intención también."},
+    {"id": "reed_flo", "group": "synthetic", "source": "source_reed.wav", "target": "ref_flo.wav", "expected_text": "Buenos días. Hoy quiero contarles una idea muy sencilla, pero no quiero que suene apurada. Cada pausa importa, cada intención también."},
+    {"id": "flo_reed", "group": "synthetic", "source": "source_flo.wav", "target": "ref_reed.wav", "expected_text": "Buenos días. Hoy quiero contarles una idea muy sencilla, pero no quiero que suene apurada. Cada pausa importa, cada intención también."},
+    {"id": "reed_eddy", "group": "synthetic", "source": "source_reed.wav", "target": "ref_eddy.wav", "expected_text": "Buenos días. Hoy quiero contarles una idea muy sencilla, pero no quiero que suene apurada. Cada pausa importa, cada intención también."},
+    {"id": "real_en", "group": "real", "source": "real_source.wav", "target": "real_target.wav", "expected_from_source": true},
+    {"id": "real_es2", "group": "real", "source": "real_source_es2.wav", "target": "real_target_es.wav", "expected_from_source": true}
+  ]
+}
