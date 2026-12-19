@@ -1,6 +1,6 @@
 # ADR-014 — Cambio de voz de un audio (voice conversion)
 
-- **Estado:** propuesto (spike completado; pendiente decisión y prueba de escucha)
+- **Estado:** rechazado por ahora (2026-12-18); no se implementa. Queda como evidencia para reevaluar.
 - **Fecha:** 2026-12-18
 - **Decisores:** Rafael Olivares
 
@@ -57,3 +57,11 @@ real española y voz real inglesa.
   contorno F0, pero la calidad depende de la voz y del modelo.
 - Cualquier modelo nuevo requiere revisar licencia de pesos, consentimiento y
   watermark antes de distribuirlo.
+
+## Decisión final (2026-12-18)
+
+Tras revisar los resultados del spike, se decide **no agregar voice conversion por ahora**.
+Lukuma Voice Creator sigue con OmniVoice para síntesis; para cambiar la voz de un clip
+generado se usará el flujo normal de regeneración con la voz destino. El spike y los
+artefactos quedan como referencia en la rama `spike/voice-conversion` para una posible
+reevaluación futura con más datos de voz real y un port MLX.

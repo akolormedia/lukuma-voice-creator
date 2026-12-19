@@ -1,6 +1,6 @@
 # Spike — Voice conversion para cambiar la voz de un audio
 
-Estado: **completado (evidencia objetiva); pendiente escucha humana y decisión de producto.**
+Estado: **completado; decisión 2026-12-18: no se implementa por ahora.**
 Fecha: 2026-12-18. Entorno: Apple M4, 16 GB RAM, macOS 26.7, Python 3.11, PyTorch MPS/CPU.
 
 ## Pregunta
@@ -97,6 +97,11 @@ como sustituto directo.
 4. **OpenVoice V2 no se recomienda** para producción: es rápido y preciso en
    tiempos, pero su conversión degrada contenido en voz real y no demuestra una
    transferencia de identidad suficiente.
+
+## Decisión
+
+**No se integra voice conversion por ahora.** El desarrollo normal sigue con
+OmniVoice; esta rama queda como evidencia para reevaluar más adelante.
 
 ## Recomendación del spike
 
